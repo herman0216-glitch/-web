@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+
+    <!-- 定义 Servlet -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.example.sy10.LoginServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>RegServlet</servlet-name>
+        <servlet-class>com.example.sy10.RegServlet</servlet-class>
+    </servlet>
+<!--    <servlet>-->
+<!--        <servlet-name>AddGoodsServlet</servlet-name>-->
+<!--        <servlet-class>com.example.sy10.AddGoodsServlet</servlet-class>-->
+<!--    </servlet>-->
+    <servlet>
+        <servlet-name>AddToCart</servlet-name>
+        <servlet-class>com.example.sy10.AddToCart</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>BuyServlet</servlet-name>
+        <servlet-class>com.example.sy10.BuyServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>GetAllGoodsServlet</servlet-name>
+        <servlet-class>com.example.sy10.GetAllGoodsServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ProcessCart</servlet-name>
+        <servlet-class>com.example.sy10.ProcessCart</servlet-class>
+    </servlet>
+<!--    <servlet>-->
+<!--        <servlet-name>FavoriteServlet</servlet-name>-->
+<!--        <servlet-class>com.example.sy10.FavoriteServlet</servlet-class>-->
+<!--    </servlet>-->
+<!--    <servlet>-->
+<!--        <servlet-name>RemoveFavoriteServlet</servlet-name>-->
+<!--        <servlet-class>com.example.sy10.RemoveFavoriteServlet</servlet-class>-->
+<!--    </servlet>-->
+
+
+
+
+
+
+<!--    <servlet-mapping>-->
+<!--        <servlet-name>RemoveFavoriteServlet</servlet-name>-->
+<!--        <url-pattern>/RemoveFavoriteServlet</url-pattern>-->
+<!--    </servlet-mapping>-->
+<!--    <servlet-mapping>-->
+<!--        <servlet-name>FavoriteServlet</servlet-name>-->
+<!--        <url-pattern>/FavoriteServlet</url-pattern>-->
+<!--    </servlet-mapping>-->
+    <servlet-mapping>
+        <servlet-name>ProcessCart</servlet-name>
+        <url-pattern>/ProcessCart</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>GetAllGoodsServlet</servlet-name>
+        <url-pattern>/GetAllGoodsServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>BuyServlet</servlet-name>
+        <url-pattern>/BuyServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>AddToCart</servlet-name>
+        <url-pattern>/AddToCart</url-pattern>
+    </servlet-mapping>
+<!--    <servlet-mapping>-->
+<!--        <servlet-name>AddGoodsServlet</servlet-name>-->
+<!--        <url-pattern>/AddGoodsServlet</url-pattern>-->
+<!--    </servlet-mapping>-->
+    <servlet-mapping>
+        <servlet-name>RegServlet</servlet-name>
+        <url-pattern>/RegServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+</web-app>
+
